@@ -1,0 +1,17 @@
+{
+  "name": "between-two-keyframes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A 50-second motion graphics film made entirely in code",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "stills": "node shoot.mjs sheet stills.png 4 .25 8 12 24 40 50 56 68 72 80 88 96 99"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.1",
+    "three": "0.188.0"
+  }
+}

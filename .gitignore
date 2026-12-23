@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+# the finished videos and the score are in the GitHub release: they are too big for the repository
+*.mp4
+*.wav
+# what the README's commands make
+stills.png
