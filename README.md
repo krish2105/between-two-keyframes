@@ -34,4 +34,4 @@ The same scenes make both films. `pick(wide, tall)` in `src/kit.js` chooses the 
 
 In the vertical film, words you need to read stay out of the top 270 and bottom 350 pixels (of 1920), where Instagram puts its own text and buttons. STRETCH and RHYTHM fill the frame on purpose.
 
-Made with Claude Code. The typeface is Anybody by Etcetera Type Co, under the SIL Open Font License (`fonts/OFL.txt`).
+The typeface is Anybody by Etcetera Type Co, under the SIL Open Font License (`fonts/OFL.txt`).
